@@ -1,0 +1,27 @@
+{
+  "name": "キュウコウレンラク｜臨時休校・時間変更のお知らせ文",
+  "short_name": "キュウコウレンラク",
+  "description": "種類：臨時休校／登校時刻の繰り下げ／下校の繰り上げ／自宅待機（様子見）／学年・学級閉鎖（期間・再開日）／行事の延期・中止。理由：暴風・大雨などの警報、大雪、地震、感染症（インフルエンザ等）、停電・断水、不審者、その他（自由に）。項目：日付（",
+  "id": "/kyuukou-renraku/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#e11d48",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
